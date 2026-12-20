@@ -1,0 +1,39 @@
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="hero-tag">Pune's practical technology training</span>
+      <h1>Build skills.<br><span>Build your future.</span></h1>
+      <p>Industry-focused courses and hands-on internships designed to turn classroom learning into practical career-ready skills.</p>
+      <div class="hero-actions"><a routerLink="/training" class="btn btn-primary">Explore Courses <span>→</span></a><a routerLink="/internships" class="btn btn-secondary">Explore Internships</a></div>
+    </div>
+    <div class="hero-visual" aria-label="Learning areas illustration">
+      <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+      <div class="visual-card main-card"><span class="visual-kicker">40-hour learning journey</span><strong>Learn. Practise.<br>Build. Showcase.</strong><div class="progress-track"><i></i></div></div>
+      <div class="float-card card-cloud"><b>Cloud</b><span>AWS · Azure</span></div>
+      <div class="float-card card-data"><b>Data + AI</b><span>ML · Analytics</span></div>
+      <div class="float-card card-code"><b>&lt;/&gt;</b><span>Full Stack</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container">
+    <div class="section-heading"><span class="eyebrow">Professional programmes</span><h2>Short courses for in-demand careers</h2><p>Seven focused programmes with structured modules, hands-on practice and a capstone project.</p></div>
+    <div class="card-grid course-preview">
+      <article class="card course-card" *ngFor="let course of courses">
+        <div class="course-top"><span class="icon-box">{{ course.number }}</span><span class="tag">{{ course.hours }} hrs</span></div>
+        <h3>{{ course.title }}</h3><p>{{ course.description }}</p>
+        <a [routerLink]="['/training', course.id]" class="card-link">View syllabus <span>→</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section-soft">
+  <div class="container home-two-col">
+    <div><span class="eyebrow">Learning that leads somewhere</span><h2>Practical education, built around real tools</h2><p class="lead">Every programme combines guided concepts, hands-on labs, mini projects and a final capstone so students leave with skills they can demonstrate.</p><div class="mini-grid"><div><strong>Concepts</strong><span>Build the foundation</span></div><div><strong>Labs</strong><span>Practise every step</span></div><div><strong>Capstone</strong><span>Create a portfolio project</span></div></div></div>
+    <div class="internship-panel"><span>Internship advantage</span><h3>Move from learning to real work</h3><ul><li>Live project experience</li><li>Expert trainer mentoring</li><li>Internship certificate</li><li>Resume and interview guidance</li></ul><a routerLink="/internships" class="btn btn-primary">View internship tracks</a></div>
+  </div>
+</section>
+
+<section class="cta-section"><div class="container cta-inner"><div><span class="eyebrow">Start your journey</span><h2>Find the right programme for your goals</h2></div><div class="cta-actions"><a routerLink="/register" class="btn btn-primary">Student Registration</a><a routerLink="/contact" class="btn btn-secondary">Talk to a Counsellor</a></div></div></section>

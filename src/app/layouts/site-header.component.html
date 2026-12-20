@@ -1,0 +1,17 @@
+<header class="site-header">
+  <div class="header-inner">
+    <a class="brand" routerLink="/" aria-label="TechBridge home" (click)="closeMenu()">
+      <span class="brand-mark">T<span>B</span></span>
+      <span class="brand-copy"><strong>{{ config.brandName }}</strong><small>IT Services Pvt. Ltd.</small></span>
+    </a>
+
+    <button class="menu-toggle" type="button" (click)="mobileOpen = !mobileOpen" [attr.aria-expanded]="mobileOpen" aria-label="Toggle navigation">
+      <span></span><span></span><span></span>
+    </button>
+
+    <nav class="main-nav" [class.open]="mobileOpen" aria-label="Primary navigation">
+      <a *ngFor="let link of links" [routerLink]="link.path" routerLinkActive="active" [routerLinkActiveOptions]="{exact: link.path === '/'}" (click)="closeMenu()">{{ link.label }}</a>
+      <a class="nav-cta" routerLink="/register" (click)="closeMenu()">Register</a>
+    </nav>
+  </div>
+</header>
