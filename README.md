@@ -1,27 +1,61 @@
-# TechBridge
+# TechBridge IT Services Website
 
-This project was generated with [Angular CLI](https://github.com/angular/angular-cli) version 16.2.15.
+Responsive Angular website for TechBridge IT Services Pvt. Ltd. and its technology training programmes in Pune.
 
-## Development server
+## Requirements
 
-Run `ng serve` for a dev server. Navigate to `http://localhost:4200/`. The application will automatically reload if you change any of the source files.
+- Node.js compatible with Angular CLI 16
+- Angular CLI 16.2.15
+- npm
 
-## Code scaffolding
+## Setup
 
-Run `ng generate component component-name` to generate a new component. You can also use `ng generate directive|pipe|service|class|guard|interface|enum|module`.
+```powershell
+cd TechBridge
+npm install
+npm start
+```
 
-## Build
+Open `http://localhost:4200/`.
 
-Run `ng build` to build the project. The build artifacts will be stored in the `dist/` directory.
+## Production Build
 
-## Running unit tests
+```powershell
+npm run build
+```
 
-Run `ng test` to execute the unit tests via [Karma](https://karma-runner.github.io).
+Build output: `dist/tech-bridge/`.
 
-## Running end-to-end tests
+## Routes
 
-Run `ng e2e` to execute the end-to-end tests via a platform of your choice. To use this command, you need to first add a package that implements end-to-end testing capabilities.
+- `/` — Home
+- `/about` — About Us
+- `/services` — Our Services
+- `/training` — Training Programs
+- `/training/:courseId` — Course Details
+- `/internships` — Internship Programs
+- `/why-choose-us` — Why Choose Us
+- `/register` — Student Registration
+- `/contact` — Contact Us
+- `/privacy-policy` — Privacy Policy
+- `/terms-and-conditions` — Terms and Conditions
 
-## Further help
+## Architecture
 
-To get more help on the Angular CLI use `ng help` or go check out the [Angular CLI Overview and Command Reference](https://angular.io/cli) page.
+- `core/` — application configuration
+- `layouts/` — shared header and footer
+- `features/` — route-level website pages
+- `models/` — typed course and internship interfaces
+- `services/` — course content, form and SEO services
+
+The application uses standalone Angular components and lazy-loaded route components.
+
+## Forms and Integrations
+
+Registration and contact forms currently use an integration-ready frontend mock service. A real backend/API has not been invented. Replace `FormService` implementations with approved API calls when the backend contract is available.
+
+Update public contact details in `src/app/core/app.config.ts` after business approval.
+
+## Deployment
+
+Build the production output and deploy `dist/tech-bridge/` to the approved static hosting service. Configure server-side routing so unknown application routes return `index.html` for Angular Router deep links.
