@@ -50,7 +50,6 @@ Course Details
 ### `/internships`
 Internship Programs
 - BCS/BCA track cards
-- B.Com (CA) track cards
 - Benefits
 - Eligibility
 - Application process

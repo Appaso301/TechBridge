@@ -29,7 +29,7 @@
 
 ## 4. Eligibility and Audience
 - Degree groups: BBA, BCA, BCS and Engineering students.
-- Internship groups: BCS, BCA and B.Com (CA).
+- Internship groups: BCS and BCA.
 - Course recommendations in the brochure:
   - BBA: Data Analytics, Generative AI, Share Market
   - BCA/BCS: Python Full Stack, Data Science, Cloud, Generative AI
@@ -84,12 +84,6 @@ All courses are 40 hours and include theory, hands-on labs and a capstone projec
 - Cyber Security
 - Data Analytics
 - Linux Administration
-
-### B.Com (CA) tracks
-- Advanced Excel
-- Tally Prime & GST
-- Income Tax & GST Practice
-- MIS & Dashboards
 
 ### Benefits
 - Live project experience
