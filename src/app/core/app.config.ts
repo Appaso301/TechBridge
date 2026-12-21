@@ -1,7 +1,7 @@
 export const APP_CONFIG = {
-  brandName: 'TechBridge',
-  companyName: 'TechBridge IT Services Pvt. Ltd.',
-  instituteName: 'TechBridge Technology Training Institute',
+  brandName: 'Info\'sWorld',
+  companyName: 'Info\'sWorld IT Services Pvt. Ltd.',
+  instituteName: 'Info\'sWorld Technology Training Institute',
   location: 'Pune, Maharashtra',
   phone: '9284563723',
   phones: ['9960450884', '9881486066', '9860414499'],

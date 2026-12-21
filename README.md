@@ -1,6 +1,6 @@
-# TechBridge IT Services Website
+# Info'sWorld IT Services Website
 
-Responsive Angular website for TechBridge IT Services Pvt. Ltd. and its technology training programmes in Pune.
+Responsive Angular website for Info'sWorld IT Services Pvt. Ltd. and its technology training programmes in Pune.
 
 ## Requirements
 
@@ -11,10 +11,11 @@ Responsive Angular website for TechBridge IT Services Pvt. Ltd. and its technolo
 ## Setup
 
 ```powershell
-cd TechBridge
 npm install
 npm start
 ```
+
+Run these commands from the Angular project directory.
 
 Open `http://localhost:4200/`.
 
@@ -24,7 +25,7 @@ Open `http://localhost:4200/`.
 npm run build
 ```
 
-Build output: `dist/tech-bridge/`.
+Build output: `dist/infos-world/`.
 
 ## Routes
 
@@ -58,4 +59,4 @@ Update public contact details in `src/app/core/app.config.ts` after business app
 
 ## Deployment
 
-Build the production output and deploy `dist/tech-bridge/` to the approved static hosting service. Configure server-side routing so unknown application routes return `index.html` for Angular Router deep links.
+Build the production output and deploy `dist/infos-world/` to the approved static hosting service. Configure server-side routing so unknown application routes return `index.html` for Angular Router deep links.

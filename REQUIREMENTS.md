@@ -1,4 +1,4 @@
-# TechBridge Website — Requirements Analysis
+# Info'sWorld Website — Requirements Analysis
 
 ## 1. Source Documents
 - `DOC-20261129-WA0012.pdf`: 11-page short-term certification brochure; primary source for company identity, course catalogue, syllabi, eligibility and registration guidance.
@@ -7,12 +7,12 @@
 - PDF visual review: the certification brochure contains 11 embedded image objects; the internship brochure contains no embedded images according to the PDF resource inventory. No separate reusable logo file was identified. A professional text mark and site branding must be created unless original assets are supplied later.
 
 ## 2. Branding Direction
-- Public website company name: **TechBridge IT Services Pvt. Ltd.**
-- User expressly directs replacing every occurrence of “KamalBerry” with “TechBridge” in visible website copy.
-- Training identity: **TechBridge Technology Training Institute**.
+- Public website company name: **Info'sWorld IT Services Pvt. Ltd.**
+- User expressly directs replacing every occurrence of “KamalBerry” with “Info'sWorld” in visible website copy.
+- Training identity: **Info'sWorld Technology Training Institute**.
 - Location: Pune, Maharashtra, India.
 - The source brochures use a structured, corporate training-brochure style. Implement a premium navy/blue and cyan/green IT palette, with strong typographic hierarchy, while preserving readable service and course information.
-- Do not invent a logo. Use an accessible text-and-icon TechBridge mark until approved logo assets are available.
+- Do not invent a logo. Use an accessible text-and-icon Info'sWorld mark until approved logo assets are available.
 
 ## 3. Company Information From References
 - Pune-based IT services and training company.
@@ -25,7 +25,7 @@
   - Email: info@rediffmail.com
   - Website: www.kamalberry.co.in
   - City: Pune, Maharashtra
-- These details are source content, not invented. The public-facing TechBridge version must use verified replacement contact details and domain if available before launch.
+- These details are source content, not invented. The public-facing Info'sWorld version must use verified replacement contact details and domain if available before launch.
 
 ## 4. Eligibility and Audience
 - Degree groups: BBA, BCA, BCS and Engineering students.
@@ -137,7 +137,7 @@ The implementation must not create unverified:
 - exam pass guarantees or investment return claims.
 
 ## 9. Implementation Preconditions
-- Confirm whether source email, phone numbers and domain are approved for TechBridge launch.
+- Confirm whether source email, phone numbers and domain are approved for Info'sWorld launch.
 - Add approved logo/image assets when available.
 - Confirm whether form submissions require a real backend.
 - Until backend confirmation, use a frontend integration-ready mock service and clearly route successful submissions to a visible confirmation state.

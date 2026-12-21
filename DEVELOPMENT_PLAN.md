@@ -1,4 +1,4 @@
-# TechBridge Website — Development Plan
+# Info'sWorld Website — Development Plan
 
 ## Status
 Phase 1 requirements analysis is complete. Implementation will start only after the user reviews the extracted requirements and sitemap.
