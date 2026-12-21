@@ -31,7 +31,7 @@
 - Degree groups: BBA, BCA, BCS and Engineering students.
 - Internship groups: BCS and BCA.
 - Course recommendations in the brochure:
-  - BBA: Data Analytics, Generative AI, Share Market
+  - BBA: Data Analytics, Generative AI
   - BCA/BCS: Python Full Stack, Data Science, Cloud, Generative AI
   - Engineering: AWS, Azure, Data Science, Generative AI, Full Stack
 
@@ -69,12 +69,6 @@ All courses are 40 hours and include theory, hands-on labs and a capstone projec
 - Modules: Python/OOP; HTML/CSS/Bootstrap; JavaScript; Django; databases/ORM; REST APIs/Git; deployment/capstone.
 - Tools: Python, Django, HTML5, CSS3, Bootstrap, JavaScript, MySQL, Git/GitHub.
 - Career paths: Python Developer Trainee; Junior Web Developer; Full Stack Intern; Backend Developer Trainee.
-
-### Share Market: Basics to Advanced
-- Modules: market basics; IPOs/orders; fundamental analysis; technical analysis; futures/options; risk/trading psychology; investing/taxation; paper trading/live demo.
-- Tools: NSE/BSE, demat account, charting tools, screener tools, trading simulator.
-- Career paths: Equity Research Trainee; Financial Market Associate; Investment Advisor Trainee; Smart Personal Investor.
-- Mandatory note: educational training only; not investment advice; market investments are subject to risk.
 
 ## 6. Internship Programs
 ### BCS/BCA tracks
