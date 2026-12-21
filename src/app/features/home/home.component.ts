@@ -9,5 +9,5 @@ import { SeoService } from '../../services/seo.service';
 export class HomeComponent implements OnInit {
   courses: Course[];
   constructor(private courseService: CourseService, private seo: SeoService) { this.courses = courseService.getCourses(); }
-  ngOnInit(): void { this.seo.setPage('TechBridge | IT Training & Internships in Pune','Practical 40-hour certification courses and industry-style internships for students in Pune.'); }
+  ngOnInit(): void { this.seo.setPage('Info\'sWorld | IT Training & Internships in Pune','Practical 40-hour certification courses and industry-style internships for students in Pune.'); }
 }

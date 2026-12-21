@@ -1,7 +1,7 @@
-# TechBridge Website — Proposed Sitemap
+# Info'sWorld Website — Proposed Sitemap
 
 ## Global Layout
-- Header with TechBridge brand mark
+- Header with Info'sWorld brand mark
 - Desktop navigation and responsive mobile menu
 - Footer with company summary, quick links, contact details and policy links
 - Optional floating WhatsApp action when an approved number is configured
@@ -13,7 +13,7 @@ Home
 - Premium hero section
 - Core course and internship highlights
 - Programme categories
-- Why choose TechBridge
+- Why choose Info'sWorld
 - Short registration/enquiry call-to-action
 - No fabricated statistics or testimonials
 
