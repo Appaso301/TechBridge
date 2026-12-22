@@ -18,17 +18,9 @@
 <app-site-footer></app-site-footer>
 
 <div *ngIf="locationNoticeOpen" class="dialog-backdrop" (click)="closeLocationNotice()">
-	<section class="location-dialog" role="dialog" aria-modal="true" aria-labelledby="location-dialog-title" (click)="$event.stopPropagation()">
+	<section class="location-dialog" role="dialog" aria-modal="true" aria-label="Info'sWorld location and course flyer" (click)="$event.stopPropagation()">
 		<button class="dialog-close" type="button" aria-label="Close location details" (click)="closeLocationNotice()">×</button>
-		<span class="dialog-pin" aria-hidden="true">⌖</span>
-		<span class="dialog-eyebrow">Location update</span>
-		<h2 id="location-dialog-title">We’re now at Akluj</h2>
-		<p>For details about our courses and internship programmes, contact the Info'sWorld team.</p>
-		<div class="dialog-actions">
-			<a class="dialog-action primary" [href]="'tel:+91' + config.phone">Call {{ config.phone }}</a>
-			<a class="dialog-action" [href]="'https://wa.me/' + config.whatsappNumber" target="_blank" rel="noopener">WhatsApp</a>
-			<a class="dialog-action" [href]="'mailto:' + config.email">Email us</a>
-		</div>
+		<img class="location-notice-image" src="assets/images/InfosWorld.png" alt="Info'sWorld courses and internship opportunities in Akluj">
 	</section>
 </div>
 
