@@ -5,7 +5,7 @@ export const APP_CONFIG = {
   location: 'Pune, Maharashtra',
   phone: '9284563723',
   phones: ['9960450884', '9881486066', '9860414499'],
-  email: 'info@rediffmail.com',
+  email: 'team@infosworld.org',
   website: 'www.kamalberry.co.in',
   whatsappNumber: '919284563723'
 };

@@ -22,7 +22,7 @@
 - Source contact details:
   - Counselling/registration phone: 9284563723
   - Internship phones: 9960450884, 9881486066, 9860414499
-  - Email: info@rediffmail.com
+  - Email: team@infosworld.org
   - Website: www.kamalberry.co.in
   - City: Pune, Maharashtra
 - These details are source content, not invented. The public-facing Info'sWorld version must use verified replacement contact details and domain if available before launch.
