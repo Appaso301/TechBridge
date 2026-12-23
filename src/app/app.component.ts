@@ -3,12 +3,13 @@ import { CommonModule } from '@angular/common';
 import { RouterOutlet } from '@angular/router';
 import { SiteHeaderComponent } from './layouts/site-header.component';
 import { SiteFooterComponent } from './layouts/site-footer.component';
+import { ChatbotComponent } from './shared/chatbot/chatbot.component';
 import { APP_CONFIG } from './core/app.config';
 
 @Component({
   selector: 'app-root',
   standalone: true,
-  imports: [CommonModule, RouterOutlet, SiteHeaderComponent, SiteFooterComponent],
+  imports: [CommonModule, RouterOutlet, SiteHeaderComponent, SiteFooterComponent, ChatbotComponent],
   templateUrl: './app.component.html',
   styleUrls: ['./app.component.css']
 })

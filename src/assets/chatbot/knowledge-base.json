@@ -1,0 +1,179 @@
+{
+  "welcomeMessage": "Hello! Welcome to Info'sWorld! How can I help you today?",
+  "suggestedQuestions": [
+    "Tell me about Info'sWorld.",
+    "What IT services do you provide?",
+    "What courses are available?",
+    "What internship programs do you offer?",
+    "Who can apply for internships?",
+    "What are the internship benefits?",
+    "How can I register?",
+    "How can I contact Info'sWorld?"
+  ],
+  "fallbackResponse": "Sorry, I don't have that information right now. Please contact the Info'sWorld team for assistance.",
+  "entries": [
+    {
+      "id": "company-overview",
+      "category": "company-information",
+      "questions": [
+        "Tell me about Info'sWorld.",
+        "What is Info'sWorld?",
+        "Who is Info'sWorld?"
+      ],
+      "keywords": ["company", "about infosworld", "technology training institute", "Pune", "Maharashtra"],
+      "answer": "Info'sWorld IT Services Pvt. Ltd. and the Info'sWorld Technology Training Institute are based in Pune, Maharashtra. The website focuses on practical technology training, hands-on internship opportunities, and course and career guidance."
+    },
+    {
+      "id": "listed-services",
+      "category": "it-services",
+      "questions": [
+        "What IT services do you provide?",
+        "What services does Info'sWorld offer?",
+        "What can Info'sWorld help me with?"
+      ],
+      "keywords": ["IT services", "services", "offerings", "professional courses", "internships", "counselling", "career guidance"],
+      "answer": "Info'sWorld's website lists professional technology training programs, hands-on internship tracks, and course counselling and career guidance. It does not provide verified details here about custom IT or software services. For a specific services enquiry, please contact the Info'sWorld team."
+    },
+    {
+      "id": "software-development-course",
+      "category": "software-development",
+      "questions": [
+        "Do you offer software development training?",
+        "What software development course is available?",
+        "Tell me about web development training."
+      ],
+      "keywords": ["software development training", "web development course", "python full stack", "Django", "HTML CSS JavaScript"],
+      "answer": "Info'sWorld lists a 40-hour Python Full Stack Development course covering Python, HTML5, CSS3, JavaScript, Django, databases, REST API basics, Git, deployment, and a capstone project. This is a training program; the website does not provide verified details about custom software development services."
+    },
+    {
+      "id": "technology-training",
+      "category": "technology-training",
+      "questions": [
+        "What technology training programs do you offer?",
+        "What courses are available?",
+        "List the available courses."
+      ],
+      "keywords": ["courses", "training programs", "professional courses", "course list", "programmes"],
+      "answer": "Info'sWorld lists six 40-hour professional courses: AWS Cloud Computing with AI, Microsoft Azure Cloud, Data Science with AI, Data Analytics, Generative AI, and Python Full Stack Development. Visit the Training page or contact the team for current batch and fee details."
+    },
+    {
+      "id": "course-aws",
+      "category": "course-descriptions",
+      "questions": ["Tell me about the AWS course.", "What is AWS Cloud Computing with AI?"],
+      "keywords": ["AWS", "Amazon Web Services", "cloud computing with AI", "EC2", "S3"],
+      "answer": "AWS Cloud Computing with AI is a 40-hour course covering AWS fundamentals, compute, storage, networking, security, databases, serverless services, AI on AWS, monitoring, and a capstone project."
+    },
+    {
+      "id": "course-azure",
+      "category": "course-descriptions",
+      "questions": ["Tell me about the Azure course.", "What is Microsoft Azure Cloud?"],
+      "keywords": ["Azure", "Microsoft cloud", "virtual machines", "Azure services"],
+      "answer": "Microsoft Azure Cloud is a 40-hour course covering cloud concepts, virtual machines, storage, networking, identity and security, app hosting, serverless, databases, monitoring, Azure AI services, and a capstone."
+    },
+    {
+      "id": "course-data-science",
+      "category": "course-descriptions",
+      "questions": ["Tell me about the Data Science course.", "What is Data Science with AI?"],
+      "keywords": ["data science", "machine learning", "Python", "deep learning", "scikit learn"],
+      "answer": "Data Science with AI is a 40-hour course covering Python for data science, data cleaning and visualization, statistics, machine learning, model evaluation, an introduction to deep learning, NLP and AI applications, and a capstone."
+    },
+    {
+      "id": "course-data-analytics",
+      "category": "course-descriptions",
+      "questions": ["Tell me about the Data Analytics course.", "What does the analytics course cover?"],
+      "keywords": ["data analytics", "Excel", "SQL", "Power BI", "dashboards", "MIS"],
+      "answer": "Data Analytics is a 40-hour course covering advanced Excel, SQL, Power BI, Python for analytics, data storytelling, and a capstone dashboard project."
+    },
+    {
+      "id": "course-generative-ai",
+      "category": "course-descriptions",
+      "questions": ["Tell me about the Generative AI course.", "What does the GenAI course cover?"],
+      "keywords": ["Generative AI", "GenAI", "prompt engineering", "LLMs", "RAG", "chatbots"],
+      "answer": "Generative AI is a 40-hour course covering AI and LLM fundamentals, prompt engineering, productivity tools, image/audio/video AI, Python and LLM APIs, RAG and chatbots, responsible AI, and a capstone."
+    },
+    {
+      "id": "course-python-full-stack",
+      "category": "course-descriptions",
+      "questions": ["Tell me about the Python Full Stack course.", "What does Python Full Stack Development cover?"],
+      "keywords": ["Python Full Stack", "Django", "web applications", "frontend", "backend"],
+      "answer": "Python Full Stack Development is a 40-hour course covering Python, HTML5, CSS3, responsive layouts, JavaScript, Django, databases, REST API basics, Git, deployment, and a web application capstone."
+    },
+    {
+      "id": "internship-tracks",
+      "category": "internship-programs",
+      "questions": [
+        "What internship programs do you offer?",
+        "Which internship tracks are available?",
+        "Tell me about your internships."
+      ],
+      "keywords": ["internships", "internship tracks", "technology internship", "BCS", "BCA"],
+      "answer": "Info'sWorld lists internship tracks in Full Stack Web Development, Python & AI / ML, Cloud Computing, Cyber Security, Data Analytics, and Linux Administration. The website describes these opportunities for BCS and BCA students in Pune. Contact the team to confirm current availability."
+    },
+    {
+      "id": "internship-eligibility",
+      "category": "internship-eligibility",
+      "questions": [
+        "Who can apply for internships?",
+        "What are the internship eligibility requirements?",
+        "Can BCA or BCS students apply for an internship?"
+      ],
+      "keywords": ["eligibility", "who can apply", "BCS students", "BCA students", "student eligibility"],
+      "answer": "The website describes the listed internship opportunities for BCS and BCA students. Contact the Info'sWorld team to confirm eligibility for a particular track."
+    },
+    {
+      "id": "internship-benefits",
+      "category": "internship-benefits",
+      "questions": [
+        "What are the internship benefits?",
+        "What will I gain from an internship?",
+        "Do internships include project experience?"
+      ],
+      "keywords": ["benefits", "live project", "trainer mentoring", "certificate", "resume", "interview guidance"],
+      "answer": "The website lists live project experience, expert trainer mentoring, an internship certificate on successful completion, and resume and interview guidance as internship benefits."
+    },
+    {
+      "id": "registration-process",
+      "category": "registration-process",
+      "questions": [
+        "How can I register?",
+        "How do I apply?",
+        "How can I sign up for a course or internship?"
+      ],
+      "keywords": ["registration", "register", "apply", "enrol", "enroll", "student registration"],
+      "answer": "Use the Student Registration page to submit your course or internship enquiry and choose a program. The team will provide counselling and confirm batch dates and fees before registration. You can also contact Info'sWorld directly for help."
+    },
+    {
+      "id": "contact-details",
+      "category": "contact-information",
+      "questions": [
+        "How can I contact Info'sWorld?",
+        "What is your phone number?",
+        "What is your email address?"
+      ],
+      "keywords": ["contact", "phone", "phone number", "call", "email", "email address", "WhatsApp", "WhatsApp number", "address"],
+      "answer": "You can call or WhatsApp Info'sWorld at +91 9284563723, or email team@infosworld.org. The website lists the location as Pune, Maharashtra; it does not provide a verified street address."
+    },
+    {
+      "id": "course-hours",
+      "category": "frequently-asked-questions",
+      "questions": [
+        "How long are the courses?",
+        "What is the course duration?",
+        "How many hours is each course?"
+      ],
+      "keywords": ["course duration", "course length", "40 hours", "how long courses"],
+      "answer": "The six professional courses listed on the website are each 40 hours. Internship duration is not specified in the available website content."
+    },
+    {
+      "id": "completion-certificate",
+      "category": "frequently-asked-questions",
+      "questions": [
+        "Do you provide a certificate?",
+        "Will I get a certificate after the program?",
+        "Is there a completion certificate?"
+      ],
+      "keywords": ["certificate", "certification", "course completion", "internship completion"],
+      "answer": "The website lists a course completion certificate and says an internship certificate is earned on successful completion. Vendor certification exams are separate where applicable; contact the team for details."
+    }
+  ]
+}
