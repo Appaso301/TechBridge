@@ -21,6 +21,20 @@ describe('ChatbotMatcherService', () => {
         questions: ['How can I contact Info\'sWorld?'],
         keywords: ['phone', 'email', 'WhatsApp'],
         answer: 'Call or email Info\'sWorld.'
+      },
+      {
+        id: 'course-fees',
+        category: 'course-fees-and-pricing',
+        questions: ['What are the course fees?'],
+        keywords: ['course fees', 'all course fees'],
+        answer: 'Here is the full course fee list.'
+      },
+      {
+        id: 'course-fee-java-full-stack',
+        category: 'course-fees-and-pricing',
+        questions: ['How much does Java Full Stack cost?'],
+        keywords: ['Java Full Stack fee', 'Java Full Stack price'],
+        answer: 'Java Full Stack costs ₹24,999.'
       }
     ]
   };
@@ -40,8 +54,12 @@ describe('ChatbotMatcherService', () => {
     expect(matcher.match('what cours are availble', knowledgeBase)).toContain('cloud, data');
   });
 
+  it('returns a single course fee for a course-specific query', () => {
+    expect(matcher.match('Java Full Stack fee', knowledgeBase)).toBe('Java Full Stack costs ₹24,999.');
+    expect(matcher.match('What are the course fees?', knowledgeBase)).toBe('Here is the full course fee list.');
+  });
+
   it('returns the verified fallback when the query has insufficient matching evidence', () => {
-    expect(matcher.match('What are the course fees?', knowledgeBase)).toBe(knowledgeBase.fallbackResponse);
     expect(matcher.match('Tell me about spacecraft engines', knowledgeBase)).toBe(knowledgeBase.fallbackResponse);
   });
 });

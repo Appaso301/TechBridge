@@ -1,3 +1,136 @@
-<section class="page-hero"><div class="container"><span class="eyebrow">Student registration</span><h1>Take the next step</h1><p>Share your details to prepare a course or internship enquiry. Batch dates and fees must be confirmed directly with the team.</p></div></section>
-<section class="section"><div class="container registration-layout"><aside><span class="eyebrow">Before you apply</span><h2>What happens next?</h2><ol><li><b>1</b><div><strong>Submit details</strong><p>Tell us what you want to learn.</p></div></li><li><b>2</b><div><strong>Course counselling</strong><p>The team confirms the right fit.</p></div></li><li><b>3</b><div><strong>Batch confirmation</strong><p>Dates and fees are confirmed before registration.</p></div></li></ol></aside>
-<form [formGroup]="form" (ngSubmit)="submit()" novalidate><div *ngIf="success" class="alert success">{{ success }}</div><div *ngIf="error" class="alert error">{{ error }}</div><div class="form-grid"><div class="field"><label for="name">Full name *</label><input id="name" formControlName="name" placeholder="Your full name"><small class="error" *ngIf="form.get('name')?.touched && form.get('name')?.invalid">Enter at least 2 characters.</small></div><div class="field"><label for="email">Email address *</label><input id="email" type="email" formControlName="email" placeholder="you@example.com"><small class="error" *ngIf="form.get('email')?.touched && form.get('email')?.invalid">Enter a valid email.</small></div><div class="field"><label for="phone">Phone number *</label><input id="phone" formControlName="phone" placeholder="10-digit phone number"><small class="error" *ngIf="form.get('phone')?.touched && form.get('phone')?.invalid">Enter a valid phone number.</small></div><div class="field"><label for="degree">Current degree *</label><select id="degree" formControlName="degree"><option value="">Select degree</option><option>BBA</option><option>BCA</option><option>BCS</option><option>Engineering</option><option>Other</option></select></div><div class="field full"><label for="college">College / institution *</label><input id="college" formControlName="college" placeholder="College name"></div><div class="field"><label for="programType">Programme type *</label><select id="programType" formControlName="programType"><option>Course</option><option>Internship</option></select></div><div class="field"><label for="program">Programme interested in *</label><select id="program" formControlName="program"><option value="">Select programme</option><optgroup label="Courses"><option *ngFor="let course of courses">{{ course }}</option></optgroup><optgroup label="Internships"><option>Full Stack Web Development</option><option>Python & AI / ML</option><option>Cloud Computing</option><option>Cyber Security</option><option>Data Analytics</option><option>Linux Administration</option></optgroup></select></div><div class="field full"><label for="preferredContact">Preferred contact method</label><select id="preferredContact" formControlName="preferredContact"><option>Phone</option><option>WhatsApp</option><option>Email</option></select></div><label class="consent full"><input type="checkbox" formControlName="consent"> I agree to be contacted regarding this programme.</label></div><button class="btn btn-primary submit-btn" type="submit" [disabled]="submitting" [class.loading]="submitting">{{ submitting ? 'Submitting...' : 'Submit Registration' }}</button></form></div></section>
+<section class="page-hero">
+  <div class="container">
+    <span class="eyebrow">Student registration</span>
+    <h1>Take the next step</h1>
+    <p>Share your details to prepare a course or internship enquiry. Batch dates and fees will be confirmed by the Info'sWorld team.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container registration-layout">
+    <aside>
+      <span class="eyebrow">Before you apply</span>
+      <h2>What happens next?</h2>
+      <ol>
+        <li><b>1</b><div><strong>Submit details</strong><p>Tell us what you want to learn.</p></div></li>
+        <li><b>2</b><div><strong>Course counselling</strong><p>The team confirms the right fit.</p></div></li>
+        <li><b>3</b><div><strong>Batch confirmation</strong><p>Dates and fees are confirmed before registration.</p></div></li>
+      </ol>
+      <p class="privacy-note">Your details are used only to respond to your registration enquiry and follow up with you. Info'sWorld does not save this form data in your browser.</p>
+    </aside>
+
+    <div class="registration-panel">
+      <div *ngIf="error" class="alert error" role="alert">{{ error }}</div>
+
+      <section
+        *ngIf="submittedRegistration as registration"
+        class="registration-success"
+        role="status"
+        aria-live="polite">
+        <div class="success-icon" aria-hidden="true">✓</div>
+        <div>
+          <span class="success-eyebrow">Registration enquiry received</span>
+          <h2>{{ successMessage }}</h2>
+          <p><strong>Student:</strong> {{ registration.fullName }}</p>
+          <p><strong>Selected programme:</strong> {{ registration.programmeType }} — {{ registration.programme }}</p>
+          <p class="email-status"><strong>Email notification:</strong> {{ emailNotificationSent ? 'Sent to ' + adminEmail : 'Not sent' }}</p>
+          <a
+            *ngIf="whatsappUrl"
+            class="btn whatsapp-btn"
+            [href]="whatsappUrl"
+            target="_blank"
+            rel="noopener noreferrer">
+            Send Registration Details on WhatsApp
+          </a>
+          <p *ngIf="whatsappConfigurationError" class="error">{{ whatsappConfigurationError }}</p>
+          <p *ngIf="whatsappUrl" class="whatsapp-note">WhatsApp opens with a pre-filled message. Review it and press Send in WhatsApp; Info'sWorld will not send it automatically.</p>
+        </div>
+      </section>
+
+      <form [formGroup]="form" (ngSubmit)="submit()" novalidate>
+        <fieldset class="registration-fields" [disabled]="submitting">
+        <div class="form-grid">
+          <div class="field">
+            <label for="fullName">Full name *</label>
+            <input id="fullName" formControlName="fullName" autocomplete="name" placeholder="Your full name">
+            <small class="error" *ngIf="form.controls.fullName.touched && form.controls.fullName.hasError('required')">Enter your full name.</small>
+            <small class="error" *ngIf="form.controls.fullName.touched && form.controls.fullName.hasError('minlength')">Name must be at least 3 characters.</small>
+            <small class="error" *ngIf="form.controls.fullName.touched && form.controls.fullName.hasError('pattern')">Name cannot contain only spaces.</small>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address *</label>
+            <input id="email" type="email" formControlName="email" autocomplete="email" placeholder="you@example.com">
+            <small class="error" *ngIf="form.controls.email.touched && form.controls.email.hasError('required')">Enter your email address.</small>
+            <small class="error" *ngIf="form.controls.email.touched && form.controls.email.hasError('email')">Enter a valid email address.</small>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number *</label>
+            <input id="phone" type="tel" inputmode="numeric" formControlName="phone" autocomplete="tel" maxlength="10" placeholder="10-digit Indian mobile number">
+            <small class="error" *ngIf="form.controls.phone.touched && form.controls.phone.hasError('required')">Enter your phone number.</small>
+            <small class="error" *ngIf="form.controls.phone.touched && form.controls.phone.hasError('pattern')">Enter a valid 10-digit Indian mobile number.</small>
+          </div>
+
+          <div class="field">
+            <label for="degree">Current degree *</label>
+            <select id="degree" formControlName="degree">
+              <option value="">Select degree</option>
+              <option *ngFor="let degree of degrees" [value]="degree">{{ degree }}</option>
+            </select>
+            <small class="error" *ngIf="form.controls.degree.touched && form.controls.degree.invalid">Select your current degree.</small>
+          </div>
+
+          <div class="field full">
+            <label for="college">College / institution *</label>
+            <input id="college" formControlName="college" autocomplete="organization" placeholder="College or institution name">
+            <small class="error" *ngIf="form.controls.college.touched && form.controls.college.invalid">Enter your college or institution.</small>
+          </div>
+
+          <div class="field">
+            <label for="programmeType">Programme type *</label>
+            <select id="programmeType" formControlName="programmeType">
+              <option value="Course">Course</option>
+              <option value="Internship">Internship</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="programme">Programme interested in *</label>
+            <select id="programme" formControlName="programme">
+              <option value="">Select programme</option>
+              <option *ngFor="let programme of programmeOptions" [value]="programme">{{ programme }}</option>
+            </select>
+            <small class="error" *ngIf="form.controls.programme.touched && form.controls.programme.invalid">Select a programme.</small>
+          </div>
+
+          <div class="field full">
+            <label for="preferredContact">Preferred contact method (optional)</label>
+            <select id="preferredContact" formControlName="preferredContact">
+              <option value="">No preference</option>
+              <option *ngFor="let method of contactMethods" [value]="method">{{ method }}</option>
+            </select>
+          </div>
+
+          <div class="consent full">
+            <label for="consent">
+              <input id="consent" type="checkbox" formControlName="consent">
+              <span>I consent to Info'sWorld using these details to respond to my registration enquiry and follow up. My details will only be shared with WhatsApp if I choose the WhatsApp button. *</span>
+            </label>
+            <small class="error" *ngIf="form.controls.consent.touched && form.controls.consent.invalid">Consent is required to submit this enquiry.</small>
+          </div>
+        </div>
+        </fieldset>
+
+        <button
+          class="btn btn-primary submit-btn"
+          type="submit"
+          [disabled]="form.invalid || submitting || !!submittedRegistration">
+          <span *ngIf="submitting" class="loading-spinner" aria-hidden="true"></span>
+          {{ submitting ? 'Sending registration…' : submittedRegistration ? 'Registration submitted' : 'Submit Registration' }}
+        </button>
+        <p class="form-footnote">Your information is sent to Info'sWorld through EmailJS for this enquiry. Frontend-only forms cannot provide strong server-side spam protection.</p>
+      </form>
+    </div>
+  </div>
+</section>

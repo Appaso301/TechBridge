@@ -53,7 +53,7 @@ The application uses standalone Angular components and lazy-loaded route compone
 
 ## Forms and Integrations
 
-Registration and contact forms currently use an integration-ready frontend mock service. A real backend/API has not been invented. Replace `FormService` implementations with approved API calls when the backend contract is available.
+The Contact Us form currently uses an integration-ready frontend mock service. A real backend/API has not been invented. Student Registration uses EmailJS and WhatsApp Click-to-Chat; see [REGISTRATION_NOTIFICATION_SETUP.md](./REGISTRATION_NOTIFICATION_SETUP.md) for setup.
 
 Update public contact details in `src/app/core/app.config.ts` after business approval.
 

@@ -9,6 +9,7 @@ export type ChatbotCategory =
   | 'internship-benefits'
   | 'registration-process'
   | 'contact-information'
+  | 'course-fees-and-pricing'
   | 'frequently-asked-questions';
 
 export interface ChatbotKnowledgeEntry {
