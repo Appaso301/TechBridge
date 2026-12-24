@@ -21,7 +21,9 @@ Keep answers grounded in approved Info'sWorld website content. Do not add unveri
 
 Add an entry to `entries` in `src/assets/chatbot/knowledge-base.json`. Give it a unique `id`, an existing category, several natural question variations, specific keywords, and one concise verified answer. For a new category, update the `ChatbotCategory` union in `src/app/shared/chatbot/chatbot-knowledge.model.ts`. Add common wording and misspellings only when they remain unambiguous.
 
-Change the welcome text and the eight opening prompts directly in `welcomeMessage` and `suggestedQuestions`.
+For course fees, keep a separate entry and concise answer for each course, and reserve the general fee entry for questions about the complete fee list. This lets course-name keywords select one course's price rather than the full list.
+
+Change the welcome text and opening prompts directly in `welcomeMessage` and `suggestedQuestions`. Knowledge entries are not automatically displayed as suggested buttons; add a question to `suggestedQuestions` when it should appear in the opening UI.
 
 ## Matching and confidence
 

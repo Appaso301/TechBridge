@@ -8,7 +8,8 @@
     "Who can apply for internships?",
     "What are the internship benefits?",
     "How can I register?",
-    "How can I contact Info'sWorld?"
+    "How can I contact Info'sWorld?",
+    "What are the course fees?"
   ],
   "fallbackResponse": "Sorry, I don't have that information right now. Please contact the Info'sWorld team for assistance.",
   "entries": [
@@ -174,6 +175,86 @@
       ],
       "keywords": ["certificate", "certification", "course completion", "internship completion"],
       "answer": "The website lists a course completion certificate and says an internship certificate is earned on successful completion. Vendor certification exams are separate where applicable; contact the team for details."
+    },
+    {
+      "id": "course-fees",
+      "category": "course-fees-and-pricing",
+      "questions": [
+        "What are the course fees?",
+        "What is the fee structure at Info'sWorld?",
+        "How much do your courses cost?",
+        "Do you offer courses under 10000?",
+        "Which is the cheapest course?",
+        "Which is the most expensive course?",
+        "Show me all courses with fees.",
+        "Is the course fee 7999?",
+        "How much should I pay for admission?"
+      ],
+      "keywords": ["course fees", "course price", "fees", "pricing", "all course fees", "7999", "9999", "14999", "24999", "29999", "admission fees", "training charges"],
+      "answer": "Here is the Info'sWorld course fee structure:\n\n1. Java Backend - ₹14,999\n2. .NET Backend - ₹14,999\n3. Java Full Stack - ₹24,999\n4. Java Full Stack + AI - ₹29,999\n5. Only Angular - ₹7,999\n6. Only React - ₹7,999\n7. HTML / CSS / JavaScript - ₹7,999\n8. Angular + JavaScript - ₹9,999\n9. React + JavaScript - ₹9,999\n\nFor current batch availability, payment details, discounts and admission information, please contact our team at +91 9284563723 or email team@infosworld.org."
+    },
+    {
+      "id": "course-fee-java-backend",
+      "category": "course-fees-and-pricing",
+      "questions": ["What is the price of Java Backend?", "What is the Java Backend course fee?"],
+      "keywords": ["Java Backend fee", "Java Backend price"],
+      "answer": "The Java Backend course fee is ₹14,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-dotnet-backend",
+      "category": "course-fees-and-pricing",
+      "questions": ["What is the fee for .NET Backend?", "What is the .NET Backend course fee?"],
+      "keywords": [".NET Backend fee", "dotnet Backend fee", ".NET Backend price"],
+      "answer": "The .NET Backend course fee is ₹14,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-java-full-stack",
+      "category": "course-fees-and-pricing",
+      "questions": ["How much does Java Full Stack cost?", "What is the fee for Java Full Stack?", "Is Java Full Stack available for 24999?"],
+      "keywords": ["Java Full Stack fee", "Java Full Stack price", "Java Full Stack cost"],
+      "answer": "The Java Full Stack course fee is ₹24,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-java-full-stack-ai",
+      "category": "course-fees-and-pricing",
+      "questions": ["What is the fee for Java Full Stack with AI?"],
+      "keywords": ["Java Full Stack AI fee", "Java Full Stack with AI fee", "Java Full Stack AI price"],
+      "answer": "The Java Full Stack + AI course fee is ₹29,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-angular",
+      "category": "course-fees-and-pricing",
+      "questions": ["What is the Angular course fee?", "What is the fee for Only Angular?"],
+      "keywords": ["Angular fee", "Angular fees", "Only Angular price"],
+      "answer": "The Only Angular course fee is ₹7,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-react",
+      "category": "course-fees-and-pricing",
+      "questions": ["What is the React course fee?", "What is the fee for Only React?"],
+      "keywords": ["React fee", "React fees", "Only React price"],
+      "answer": "The Only React course fee is ₹7,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-html-css-javascript",
+      "category": "course-fees-and-pricing",
+      "questions": ["How much does HTML CSS JavaScript cost?", "What is the HTML CSS JavaScript course fee?"],
+      "keywords": ["HTML CSS JavaScript fees", "HTML CSS JavaScript price"],
+      "answer": "The HTML / CSS / JavaScript course fee is ₹7,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-angular-javascript",
+      "category": "course-fees-and-pricing",
+      "questions": ["What is the fee for Angular with JavaScript?"],
+      "keywords": ["Angular with JavaScript fee", "Angular JavaScript price"],
+      "answer": "The Angular + JavaScript course fee is ₹9,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
+    },
+    {
+      "id": "course-fee-react-javascript",
+      "category": "course-fees-and-pricing",
+      "questions": ["What is the fee for React with JavaScript?"],
+      "keywords": ["React with JavaScript fee", "React JavaScript price"],
+      "answer": "The React + JavaScript course fee is ₹9,999. For current batch availability and payment details, contact Info'sWorld at +91 9284563723 or team@infosworld.org."
     }
   ]
 }
