@@ -11,7 +11,7 @@
   <div class="footer-bottom">
     <span>© {{ 2026 }} {{ config.companyName }}</span>
     <span class="visitor-counter" aria-live="polite">
-      <span>Page visits</span>
+      <span>Visitor Count</span>
       <strong *ngIf="visitorCount !== null; else unavailableCount">{{ visitorCount | number }}</strong>
       <ng-template #unavailableCount>
         <span>{{ counterUnavailable ? 'Unavailable' : 'Loading…' }}</span>
