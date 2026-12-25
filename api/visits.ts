@@ -1,10 +1,30 @@
-import type { VercelRequest, VercelResponse } from '@vercel/node';
+interface InfoWorldCounterRequest {
+  method?: string;
+  headers: {
+    origin?: string;
+    host?: string;
+  };
+}
 
-const { Redis } = require('@upstash/redis') as typeof import('@upstash/redis');
+interface InfoWorldCounterResponse {
+  setHeader(name: string, value: string): void;
+  status(code: number): InfoWorldCounterResponse;
+  json(body: unknown): void;
+}
+
+interface InfoWorldRedisModule {
+  Redis: {
+    fromEnv(): {
+      incr(key: string): Promise<number>;
+    };
+  };
+}
+
+const { Redis } = require('@upstash/redis') as InfoWorldRedisModule;
 
 const counterKey = 'infosworld:page-visits';
 
-async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
+async function handler(req: InfoWorldCounterRequest, res: InfoWorldCounterResponse): Promise<void> {
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Content-Type-Options', 'nosniff');
 
