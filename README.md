@@ -53,9 +53,11 @@ The application uses standalone Angular components and lazy-loaded route compone
 
 ## Forms and Integrations
 
-The Contact Us form currently uses an integration-ready frontend mock service. A real backend/API has not been invented. Student Registration uses EmailJS and WhatsApp Click-to-Chat; see [REGISTRATION_NOTIFICATION_SETUP.md](./REGISTRATION_NOTIFICATION_SETUP.md) for setup.
+The Contact Us form currently uses a frontend mock service and does not submit to an API. Student Registration uses EmailJS and WhatsApp Click-to-Chat; see [REGISTRATION_NOTIFICATION_SETUP.md](./REGISTRATION_NOTIFICATION_SETUP.md) for setup.
 
 Update public contact details in `src/app/core/app.config.ts` after business approval.
+
+The footer page-visit total uses a Vercel serverless endpoint and Upstash Redis. Configure the server-side Redis environment values before deployment; see [VISITOR_COUNTER_SETUP.md](./VISITOR_COUNTER_SETUP.md).
 
 ## Deployment
 
