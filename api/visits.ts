@@ -1,5 +1,6 @@
 import type { VercelRequest, VercelResponse } from '@vercel/node';
-import { Redis } from '@upstash/redis';
+
+const { Redis } = require('@upstash/redis') as typeof import('@upstash/redis');
 
 const counterKey = 'infosworld:page-visits';
 
