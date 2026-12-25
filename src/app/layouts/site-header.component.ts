@@ -12,6 +12,7 @@ import { APP_CONFIG } from '../core/app.config';
 })
 export class SiteHeaderComponent {
   mobileOpen = false;
+  offerVisible = true;
   readonly config = APP_CONFIG;
   readonly links = [
     { label: 'Home', path: '/' },
@@ -23,4 +24,5 @@ export class SiteHeaderComponent {
     { label: 'Contact', path: '/contact' }
   ];
   closeMenu(): void { this.mobileOpen = false; }
+  dismissOffer(): void { this.offerVisible = false; }
 }
