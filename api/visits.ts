@@ -4,7 +4,7 @@ const { Redis } = require('@upstash/redis') as typeof import('@upstash/redis');
 
 const counterKey = 'infosworld:page-visits';
 
-export default async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
+async function handler(req: VercelRequest, res: VercelResponse): Promise<void> {
   res.setHeader('Cache-Control', 'no-store');
   res.setHeader('X-Content-Type-Options', 'nosniff');
 
@@ -38,3 +38,5 @@ export default async function handler(req: VercelRequest, res: VercelResponse): 
     res.status(503).json({ error: 'The Info\'sWorld page-visit counter is unavailable.' });
   }
 }
+
+module.exports = handler;
