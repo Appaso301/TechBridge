@@ -1,3 +1,10 @@
+<aside *ngIf="offerVisible" class="course-offer" aria-label="Limited course offer">
+  <div class="offer-content">
+    <span class="offer-copy">Limited Offer: Enroll in any IT Course &amp; Get the Alchemist English Speaking Course <strong>100% FREE!</strong></span>
+    <a class="offer-claim" routerLink="/register">Claim Now <span aria-hidden="true">→</span></a>
+  </div>
+  <button class="offer-dismiss" type="button" aria-label="Dismiss course offer" (click)="dismissOffer()">×</button>
+</aside>
 <header class="site-header">
   <div class="header-inner">
     <a class="brand" routerLink="/" aria-label="Info'sWorld home" (click)="closeMenu()">
