@@ -8,5 +8,20 @@
     <div><h3>Student Services</h3><a routerLink="/why-choose-us">Why Choose Us</a><a routerLink="/register">Student Registration</a><a routerLink="/contact">Contact Us</a></div>
     <div><h3>Contact</h3><a [href]="'tel:+91' + config.phone">+91 {{ config.phone }}</a><a [href]="'mailto:' + config.email">{{ config.email }}</a><span>{{ config.location }}</span></div>
   </div>
-  <div class="footer-bottom"><span>© {{ 2026 }} {{ config.companyName }}</span><div><a routerLink="/privacy-policy">Privacy Policy</a><a routerLink="/terms-and-conditions">Terms & Conditions</a></div></div>
+  <div class="footer-bottom">
+    <span>© {{ 2026 }} {{ config.companyName }}</span>
+    <span class="visitor-counter" aria-live="polite">
+      <span>Page visits</span>
+      <strong *ngIf="visitorCount !== null; else unavailableCount">{{ visitorCount | number }}</strong>
+      <ng-template #unavailableCount>
+        <span>{{ counterUnavailable ? 'Unavailable' : 'Loading…' }}</span>
+      </ng-template>
+    </span>
+    <div class="footer-meta">
+      <nav aria-label="Legal links">
+        <a routerLink="/privacy-policy">Privacy Policy</a>
+        <a routerLink="/terms-and-conditions">Terms & Conditions</a>
+      </nav>
+    </div>
+  </div>
 </footer>

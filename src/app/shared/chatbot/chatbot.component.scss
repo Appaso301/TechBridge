@@ -108,6 +108,7 @@
   background: #25d366;
   box-shadow: 0 10px 30px rgba(9, 24, 46, .24);
   color: #fff;
+  animation: whatsapp-float 1s ease-in-out infinite;
   transition: transform .2s ease, background .2s ease;
 
   &:hover {
@@ -517,6 +518,17 @@ a:focus-visible {
 @keyframes sparkle-blink {
   0%, 100% { opacity: .35; transform: scale(.72) rotate(0); }
   50% { opacity: 1; transform: scale(1.2) rotate(45deg); }
+}
+
+@keyframes whatsapp-float {
+  0%, 100% {
+    transform: translateY(0) scale(1);
+    box-shadow: 0 10px 30px rgba(9, 24, 46, .24);
+  }
+  50% {
+    transform: translateY(-4px) scale(1.04);
+    box-shadow: 0 14px 34px rgba(9, 24, 46, .3);
+  }
 }
 
 @keyframes orbit-clockwise {
