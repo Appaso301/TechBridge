@@ -1,12 +1,12 @@
 import { Component } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, NgOptimizedImage } from '@angular/common';
 import { RouterLink, RouterLinkActive } from '@angular/router';
 import { APP_CONFIG } from '../core/app.config';
 
 @Component({
   selector: 'app-site-header',
   standalone: true,
-  imports: [CommonModule, RouterLink, RouterLinkActive],
+  imports: [CommonModule, NgOptimizedImage, RouterLink, RouterLinkActive],
   templateUrl: './site-header.component.html',
   styleUrls: ['./site-header.component.css']
 })

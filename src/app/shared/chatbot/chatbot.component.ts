@@ -4,10 +4,11 @@ import {
   DestroyRef,
   ElementRef,
   OnInit,
+  PLATFORM_ID,
   ViewChild,
   inject
 } from '@angular/core';
-import { CommonModule } from '@angular/common';
+import { CommonModule, isPlatformBrowser } from '@angular/common';
 import { FormsModule } from '@angular/forms';
 import { RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
@@ -37,6 +38,7 @@ export class ChatbotComponent implements OnInit, AfterViewChecked {
   private shouldScroll = false;
   private replyTimer?: ReturnType<typeof setTimeout>;
   private readonly destroyRef = inject(DestroyRef);
+  private readonly platformId = inject(PLATFORM_ID);
 
   constructor(readonly chatbot: ChatbotService) {}
 
@@ -47,7 +49,9 @@ export class ChatbotComponent implements OnInit, AfterViewChecked {
         this.messages.splice(0, this.messages.length, ...messages);
         this.shouldScroll = true;
       });
-    this.loadKnowledgeBase();
+    if (isPlatformBrowser(this.platformId)) {
+      this.loadKnowledgeBase();
+    }
   }
 
   ngAfterViewChecked(): void {
