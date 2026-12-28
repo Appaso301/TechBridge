@@ -13,7 +13,7 @@
         "build": {
           "builder": "@angular-devkit/build-angular:browser",
           "options": {
-            "outputPath": "dist/infos-world",
+            "outputPath": "dist/InfosWorld/browser",
             "index": "src/index.html",
             "main": "src/main.ts",
             "polyfills": [
@@ -22,7 +22,17 @@
             "tsConfig": "tsconfig.app.json",
             "assets": [
               "src/favicon.ico",
-              "src/assets"
+              "src/assets",
+              {
+                "glob": "robots.txt",
+                "input": "src",
+                "output": "/"
+              },
+              {
+                "glob": "sitemap.xml",
+                "input": "src",
+                "output": "/"
+              }
             ],
             "styles": [
               "src/styles.css"
@@ -97,6 +107,81 @@
             ],
             "scripts": []
           }
+        },
+        "server": {
+          "builder": "@angular-devkit/build-angular:server",
+          "options": {
+            "outputPath": "dist/InfosWorld/server",
+            "main": "server.ts",
+            "tsConfig": "tsconfig.server.json"
+          },
+          "configurations": {
+            "production": {
+              "outputHashing": "media",
+              "fileReplacements": [
+                {
+                  "replace": "src/environments/environment.ts",
+                  "with": "src/environments/environment.prod.ts"
+                }
+              ]
+            },
+            "development": {
+              "buildOptimizer": false,
+              "optimization": false,
+              "sourceMap": true,
+              "extractLicenses": false,
+              "vendorChunk": true
+            }
+          },
+          "defaultConfiguration": "production"
+        },
+        "serve-ssr": {
+          "builder": "@nguniversal/builders:ssr-dev-server",
+          "configurations": {
+            "development": {
+              "browserTarget": "InfosWorld:build:development",
+              "serverTarget": "InfosWorld:server:development"
+            },
+            "production": {
+              "browserTarget": "InfosWorld:build:production",
+              "serverTarget": "InfosWorld:server:production"
+            }
+          },
+          "defaultConfiguration": "development"
+        },
+        "prerender": {
+          "builder": "@nguniversal/builders:prerender",
+          "options": {
+            "routes": [
+              "/",
+              "/about",
+              "/services",
+              "/training",
+              "/training/aws-cloud-ai",
+              "/training/microsoft-azure-cloud",
+              "/training/data-science-ai",
+              "/training/data-analytics",
+              "/training/generative-ai",
+              "/training/python-full-stack",
+              "/internships",
+              "/why-choose-us",
+              "/register",
+              "/contact",
+              "/privacy-policy",
+              "/terms-and-conditions"
+            ]
+          },
+          "configurations": {
+            "production": {
+              "browserTarget": "InfosWorld:build:production",
+              "serverTarget": "InfosWorld:server:production"
+            },
+            "development": {
+              "browserTarget": "InfosWorld:build:development",
+              "serverTarget": "InfosWorld:server:development"
+            }
+          },
+          "defaultConfiguration": "production"
         }
       }
     }

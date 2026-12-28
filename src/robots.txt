@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /login
+Disallow: /account
+Disallow: /cart
+
+Sitemap: https://www.infosworld.com/sitemap.xml

@@ -1,5 +1,6 @@
-import { CommonModule } from '@angular/common';
-import { Component, DestroyRef, OnInit, inject } from '@angular/core';
+import { CommonModule, isPlatformBrowser } from '@angular/common';
+import { Component, DestroyRef, OnInit, PLATFORM_ID, inject } from '@angular/core';
+import { NgOptimizedImage } from '@angular/common';
 import { NavigationEnd, Router, RouterLink } from '@angular/router';
 import { takeUntilDestroyed } from '@angular/core/rxjs-interop';
 import { EMPTY, catchError, concatMap, filter, merge, of, tap } from 'rxjs';
@@ -9,7 +10,7 @@ import { VisitorCounterService } from '../services/visitor-counter.service';
 @Component({
   selector: 'app-site-footer',
   standalone: true,
-  imports: [CommonModule, RouterLink],
+  imports: [CommonModule, NgOptimizedImage, RouterLink],
   templateUrl: './site-footer.component.html',
   styleUrls: ['./site-footer.component.css']
 })
@@ -18,6 +19,7 @@ export class SiteFooterComponent implements OnInit {
   visitorCount: number | null = null;
   counterUnavailable = false;
   private readonly destroyRef = inject(DestroyRef);
+  private readonly platformId = inject(PLATFORM_ID);
 
   constructor(
     private readonly router: Router,
@@ -25,6 +27,10 @@ export class SiteFooterComponent implements OnInit {
   ) {}
 
   ngOnInit(): void {
+    if (!isPlatformBrowser(this.platformId)) {
+      return;
+    }
+
     const initialPageView = this.router.navigated ? of(null) : EMPTY;
     merge(
       initialPageView,

@@ -22,7 +22,6 @@ import {
   EmailNotificationService
 } from '../../services/email-notification.service';
 import { WhatsAppNotificationService } from '../../services/whatsapp-notification.service';
-import { SeoService } from '../../services/seo.service';
 
 function minimumTrimmedLength(minimum: number) {
   return (control: AbstractControl): ValidationErrors | null => {
@@ -90,8 +89,7 @@ export class RegistrationComponent implements OnInit {
     private readonly formBuilder: FormBuilder,
     private readonly route: ActivatedRoute,
     private readonly emailNotifications: EmailNotificationService,
-    private readonly whatsappNotifications: WhatsAppNotificationService,
-    seo: SeoService
+    private readonly whatsappNotifications: WhatsAppNotificationService
   ) {
     this.form = this.formBuilder.nonNullable.group({
       fullName: ['', [Validators.required, minimumTrimmedLength(3)]],
@@ -104,10 +102,6 @@ export class RegistrationComponent implements OnInit {
       preferredContact: ['' as PreferredContactMethod | ''],
       consent: [false, Validators.requiredTrue]
     });
-    seo.setPage(
-      'Student Registration | Info\'sWorld',
-      'Submit a student registration enquiry for Info\'sWorld courses or internships in Pune.'
-    );
   }
 
   get programmeOptions(): string[] {
