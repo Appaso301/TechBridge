@@ -1,7 +1,7 @@
 const fs = require('node:fs');
 const path = require('node:path');
 
-const origin = 'https://www.infosworld.com';
+const origin = 'https://www.infosworld.org';
 const projectRoot = path.resolve(__dirname, '..');
 const courseServicePath = path.join(projectRoot, 'src', 'app', 'services', 'course.service.ts');
 const courseService = fs.readFileSync(courseServicePath, 'utf8');
