@@ -10,7 +10,7 @@ export interface SeoPageMetadata {
   organization?: boolean;
 }
 
-const CANONICAL_ORIGIN = 'https://www.infosworld.com';
+const CANONICAL_ORIGIN = 'https://www.infosworld.org';
 const SOCIAL_IMAGE = `${CANONICAL_ORIGIN}/assets/images/Enroll%20and%20Get%20a%20Free%20Bonus.png`;
 
 const COURSE_DESCRIPTIONS: Record<string, string> = {
