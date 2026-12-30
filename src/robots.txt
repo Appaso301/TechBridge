@@ -5,4 +5,4 @@ Disallow: /login
 Disallow: /account
 Disallow: /cart
 
-Sitemap: https://www.infosworld.com/sitemap.xml
+Sitemap: https://www.infosworld.org/sitemap.xml
